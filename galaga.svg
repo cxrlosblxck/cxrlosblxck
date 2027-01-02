@@ -1,0 +1,1379 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" style="background:#03020a">
+  
+  <defs>
+    <filter id="glow-laser" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow-enemy" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow-player" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="nebula" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#1a0b2e" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#0d0221" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#03020a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hudGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  
+  
+  <rect x="0" y="0" width="900" height="280" fill="url(#nebula)"/>
+  
+  <g opacity="0.3"><circle cx="684" cy="23" r="0.52" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="23" to="290" dur="11.38s" begin="0.39s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="3.80s" repeatCount="indefinite"/>
+    </circle><circle cx="257" cy="241" r="0.94" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="241" to="290" dur="11.79s" begin="0.17s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="3.94s" repeatCount="indefinite"/>
+    </circle><circle cx="398" cy="19" r="0.77" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="19" to="290" dur="9.50s" begin="1.45s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="3.47s" repeatCount="indefinite"/>
+    </circle><circle cx="131" cy="124" r="0.90" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="124" to="290" dur="11.54s" begin="0.68s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="3.87s" repeatCount="indefinite"/>
+    </circle><circle cx="316" cy="188" r="0.80" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="188" to="290" dur="10.57s" begin="0.30s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="2.68s" repeatCount="indefinite"/>
+    </circle><circle cx="130" cy="242" r="0.53" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="242" to="290" dur="8.93s" begin="0.45s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="2.96s" repeatCount="indefinite"/>
+    </circle><circle cx="364" cy="155" r="0.70" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="155" to="290" dur="9.82s" begin="3.92s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="3.87s" repeatCount="indefinite"/>
+    </circle><circle cx="784" cy="12" r="0.78" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="12" to="290" dur="8.54s" begin="1.51s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="3.82s" repeatCount="indefinite"/>
+    </circle><circle cx="665" cy="166" r="0.68" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="166" to="290" dur="8.93s" begin="4.03s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="2.83s" repeatCount="indefinite"/>
+    </circle><circle cx="779" cy="260" r="0.90" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="260" to="290" dur="9.91s" begin="4.13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="3.87s" repeatCount="indefinite"/>
+    </circle><circle cx="703" cy="177" r="0.90" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="177" to="290" dur="10.14s" begin="1.43s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="2.56s" repeatCount="indefinite"/>
+    </circle><circle cx="212" cy="15" r="0.92" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="15" to="290" dur="10.12s" begin="4.03s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="2.21s" repeatCount="indefinite"/>
+    </circle><circle cx="59" cy="137" r="0.70" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="137" to="290" dur="10.74s" begin="0.77s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="2.85s" repeatCount="indefinite"/>
+    </circle><circle cx="230" cy="222" r="0.83" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="222" to="290" dur="9.38s" begin="2.88s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="3.58s" repeatCount="indefinite"/>
+    </circle><circle cx="387" cy="167" r="0.98" fill="#ffd6a5" opacity="0.4">
+      <animate attributeName="cy" from="167" to="290" dur="10.88s" begin="0.46s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.12;0.4" dur="2.22s" repeatCount="indefinite"/>
+    </circle></g>
+  <g opacity="0.6"><circle cx="778" cy="76" r="1.16" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="76" to="290" dur="6.19s" begin="4.66s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.17s" repeatCount="indefinite"/>
+    </circle><circle cx="275" cy="35" r="1.49" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="35" to="290" dur="5.84s" begin="1.75s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.29s" repeatCount="indefinite"/>
+    </circle><circle cx="784" cy="66" r="1.01" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="66" to="290" dur="7.02s" begin="4.11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.08s" repeatCount="indefinite"/>
+    </circle><circle cx="674" cy="236" r="0.84" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="236" to="290" dur="5.29s" begin="3.07s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.28s" repeatCount="indefinite"/>
+    </circle><circle cx="227" cy="143" r="0.96" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="143" to="290" dur="5.17s" begin="0.46s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.95s" repeatCount="indefinite"/>
+    </circle><circle cx="542" cy="71" r="0.94" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="71" to="290" dur="7.32s" begin="0.60s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.92s" repeatCount="indefinite"/>
+    </circle><circle cx="66" cy="17" r="0.89" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="17" to="290" dur="7.76s" begin="2.65s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.56s" repeatCount="indefinite"/>
+    </circle><circle cx="78" cy="145" r="1.30" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="145" to="290" dur="7.05s" begin="0.27s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.44s" repeatCount="indefinite"/>
+    </circle><circle cx="762" cy="67" r="1.15" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="67" to="290" dur="6.12s" begin="2.77s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.18s" repeatCount="indefinite"/>
+    </circle><circle cx="327" cy="110" r="1.48" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="110" to="290" dur="6.83s" begin="1.28s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.44s" repeatCount="indefinite"/>
+    </circle><circle cx="653" cy="127" r="0.81" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="127" to="290" dur="7.32s" begin="1.67s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.89s" repeatCount="indefinite"/>
+    </circle><circle cx="222" cy="213" r="1.35" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="213" to="290" dur="5.10s" begin="0.67s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.37s" repeatCount="indefinite"/>
+    </circle><circle cx="204" cy="266" r="1.45" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="266" to="290" dur="6.35s" begin="4.09s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.56s" repeatCount="indefinite"/>
+    </circle><circle cx="276" cy="150" r="1.32" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="150" to="290" dur="6.48s" begin="1.82s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.68s" repeatCount="indefinite"/>
+    </circle><circle cx="700" cy="75" r="1.13" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="75" to="290" dur="5.17s" begin="3.48s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.77s" repeatCount="indefinite"/>
+    </circle><circle cx="391" cy="56" r="0.96" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="56" to="290" dur="5.24s" begin="4.26s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.29s" repeatCount="indefinite"/>
+    </circle><circle cx="591" cy="153" r="1.31" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="153" to="290" dur="5.20s" begin="4.37s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.41s" repeatCount="indefinite"/>
+    </circle><circle cx="807" cy="173" r="1.43" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="173" to="290" dur="6.25s" begin="3.48s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.87s" repeatCount="indefinite"/>
+    </circle><circle cx="276" cy="272" r="1.30" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="272" to="290" dur="6.70s" begin="1.71s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.97s" repeatCount="indefinite"/>
+    </circle><circle cx="450" cy="108" r="1.12" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="108" to="290" dur="7.95s" begin="2.73s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="3.96s" repeatCount="indefinite"/>
+    </circle><circle cx="174" cy="143" r="1.01" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="143" to="290" dur="5.06s" begin="2.17s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.99s" repeatCount="indefinite"/>
+    </circle><circle cx="474" cy="186" r="1.39" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="186" to="290" dur="7.96s" begin="3.55s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.23s" repeatCount="indefinite"/>
+    </circle><circle cx="223" cy="16" r="0.87" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="16" to="290" dur="6.50s" begin="3.16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.56s" repeatCount="indefinite"/>
+    </circle><circle cx="425" cy="203" r="1.38" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="203" to="290" dur="5.90s" begin="1.99s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.77s" repeatCount="indefinite"/>
+    </circle><circle cx="763" cy="78" r="1.21" fill="#a0c4ff" opacity="0.6">
+      <animate attributeName="cy" from="78" to="290" dur="6.22s" begin="1.09s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.18;0.6" dur="2.86s" repeatCount="indefinite"/>
+    </circle></g>
+  <g opacity="0.9"><circle cx="524" cy="220" r="1.05" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="220" to="290" dur="4.03s" begin="4.07s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.56s" repeatCount="indefinite"/>
+    </circle><circle cx="545" cy="39" r="1.04" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="39" to="290" dur="4.07s" begin="4.88s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.07s" repeatCount="indefinite"/>
+    </circle><circle cx="498" cy="185" r="1.64" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="185" to="290" dur="4.75s" begin="1.56s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.87s" repeatCount="indefinite"/>
+    </circle><circle cx="436" cy="172" r="1.90" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="172" to="290" dur="3.17s" begin="2.91s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.09s" repeatCount="indefinite"/>
+    </circle><circle cx="580" cy="240" r="1.74" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="240" to="290" dur="3.86s" begin="1.23s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.83s" repeatCount="indefinite"/>
+    </circle><circle cx="411" cy="190" r="1.27" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="190" to="290" dur="3.40s" begin="1.70s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.99s" repeatCount="indefinite"/>
+    </circle><circle cx="399" cy="183" r="1.92" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="183" to="290" dur="4.64s" begin="0.72s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.63s" repeatCount="indefinite"/>
+    </circle><circle cx="363" cy="133" r="1.39" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="133" to="290" dur="3.91s" begin="0.71s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.17s" repeatCount="indefinite"/>
+    </circle><circle cx="532" cy="259" r="1.29" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="259" to="290" dur="3.96s" begin="0.65s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.22s" repeatCount="indefinite"/>
+    </circle><circle cx="506" cy="59" r="1.60" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="59" to="290" dur="3.89s" begin="0.08s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.75s" repeatCount="indefinite"/>
+    </circle><circle cx="802" cy="279" r="1.54" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="279" to="290" dur="3.30s" begin="4.57s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.49s" repeatCount="indefinite"/>
+    </circle><circle cx="574" cy="81" r="1.92" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="81" to="290" dur="3.56s" begin="2.45s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.37s" repeatCount="indefinite"/>
+    </circle><circle cx="76" cy="193" r="1.29" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="193" to="290" dur="3.39s" begin="4.74s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.77s" repeatCount="indefinite"/>
+    </circle><circle cx="365" cy="217" r="1.85" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="217" to="290" dur="4.80s" begin="1.27s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.54s" repeatCount="indefinite"/>
+    </circle><circle cx="605" cy="220" r="1.08" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="220" to="290" dur="3.20s" begin="1.42s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.21s" repeatCount="indefinite"/>
+    </circle><circle cx="6" cy="187" r="1.93" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="187" to="290" dur="3.28s" begin="0.46s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.77s" repeatCount="indefinite"/>
+    </circle><circle cx="46" cy="112" r="1.80" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="112" to="290" dur="4.15s" begin="0.71s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="3.99s" repeatCount="indefinite"/>
+    </circle><circle cx="796" cy="24" r="1.75" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="24" to="290" dur="4.65s" begin="4.97s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.29s" repeatCount="indefinite"/>
+    </circle><circle cx="815" cy="261" r="1.67" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="261" to="290" dur="3.96s" begin="4.35s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.11s" repeatCount="indefinite"/>
+    </circle><circle cx="479" cy="116" r="1.25" fill="#ffffff" opacity="0.9">
+      <animate attributeName="cy" from="116" to="290" dur="4.95s" begin="4.92s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.27;0.9" dur="2.15s" repeatCount="indefinite"/>
+    </circle></g>
+  
+  <line x1="786" y1="77" x2="746" y2="92" stroke="#ffffff" stroke-width="1" opacity="0">
+    <animate attributeName="opacity" values="0;0.8;0" dur="1.2s" begin="4.33s" repeatCount="indefinite"/>
+    <animate attributeName="x1" from="786" to="986" dur="1.2s" begin="4.33s" repeatCount="indefinite"/>
+    <animate attributeName="x2" from="746" to="946" dur="1.2s" begin="4.33s" repeatCount="indefinite"/>
+    <animate attributeName="y1" from="77" to="157" dur="1.2s" begin="4.33s" repeatCount="indefinite"/>
+    <animate attributeName="y2" from="92" to="172" dur="1.2s" begin="4.33s" repeatCount="indefinite"/>
+  </line>
+  <line x1="525" y1="18" x2="485" y2="33" stroke="#ffffff" stroke-width="1" opacity="0">
+    <animate attributeName="opacity" values="0;0.8;0" dur="1.2s" begin="8.64s" repeatCount="indefinite"/>
+    <animate attributeName="x1" from="525" to="725" dur="1.2s" begin="8.64s" repeatCount="indefinite"/>
+    <animate attributeName="x2" from="485" to="685" dur="1.2s" begin="8.64s" repeatCount="indefinite"/>
+    <animate attributeName="y1" from="18" to="98" dur="1.2s" begin="8.64s" repeatCount="indefinite"/>
+    <animate attributeName="y2" from="33" to="113" dur="1.2s" begin="8.64s" repeatCount="indefinite"/>
+  </line>
+  
+  <g>
+    <g><g filter="url(#glow-enemy)">
+    <ellipse cx="130" cy="33" rx="14" ry="10" fill="none" stroke="#FF00FF" stroke-width="1" opacity="0.5">
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="1s" repeatCount="indefinite"/>
+    </ellipse>
+    <rect x="122" y="25" width="16" height="16" rx="3" fill="#FF00FF"/>
+    <circle cx="126" cy="31" r="2" fill="#ffffff"/>
+    <circle cx="134" cy="31" r="2" fill="#ffffff"/>
+    <rect x="127" y="36" width="6" height="2" fill="#ffffff"/>
+  </g></g>
+  <g>
+    <!-- El enemigo parpadea y desaparece al ser "impactado" -->
+    <g>
+      <animate attributeName="opacity" 
+        values="1;1;0.2;0;1;1" 
+        keyTimes="0;0.275;0.283;0.315;0.350;1" 
+        dur="20s" 
+        repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <ellipse cx="215" cy="33" rx="14" ry="10" fill="none" stroke="#FF00FF" stroke-width="1" opacity="0.5">
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="1s" repeatCount="indefinite"/>
+    </ellipse>
+    <rect x="207" y="25" width="16" height="16" rx="3" fill="#FF00FF"/>
+    <circle cx="211" cy="31" r="2" fill="#ffffff"/>
+    <circle cx="219" cy="31" r="2" fill="#ffffff"/>
+    <rect x="212" y="36" width="6" height="2" fill="#ffffff"/>
+  </g>
+    </g>
+    <!-- Explosión sincronizada -->
+    
+    <circle cx="215" cy="25" r="3.85" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;231" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;25" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.85;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="3.65" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;238.46149283687348" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;42.04577231648172" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.65;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="3.79" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;219.63525491562422" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;39.265847744427305" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.79;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="2.73" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;208.5106431181261" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;44.97218684219823" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.73;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="3.07" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;190.72949016875157" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;42.633557568774194" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.07;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="3.68" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;193" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;25.000000000000004" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.68;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="2.10" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;199.628677106876" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;13.832080206443013" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.10;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="2.10" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;205.72949016875157" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;-3.5316954888546057" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.10;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="2.06" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;222.72542485937367" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;1.223587092621159" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.06;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="215" cy="25" r="2.98" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="215;237.65247584249852" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;8.542012935810746" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.98;0" dur="0.5s" begin="5.5s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="215" cy="25" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="5.5s" repeatCount="indefinite"/>
+  </circle>
+  </g><g><g filter="url(#glow-enemy)">
+    <ellipse cx="300" cy="33" rx="14" ry="10" fill="none" stroke="#FF00FF" stroke-width="1" opacity="0.5">
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="1s" repeatCount="indefinite"/>
+    </ellipse>
+    <rect x="292" y="25" width="16" height="16" rx="3" fill="#FF00FF"/>
+    <circle cx="296" cy="31" r="2" fill="#ffffff"/>
+    <circle cx="304" cy="31" r="2" fill="#ffffff"/>
+    <rect x="297" y="36" width="6" height="2" fill="#ffffff"/>
+  </g></g>
+  <g>
+    <!-- El enemigo parpadea y desaparece al ser "impactado" -->
+    <g>
+      <animate attributeName="opacity" 
+        values="1;1;0.2;0;1;1" 
+        keyTimes="0;0.450;0.458;0.490;0.525;1" 
+        dur="20s" 
+        repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <ellipse cx="385" cy="33" rx="14" ry="10" fill="none" stroke="#FF00FF" stroke-width="1" opacity="0.5">
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="1s" repeatCount="indefinite"/>
+    </ellipse>
+    <rect x="377" y="25" width="16" height="16" rx="3" fill="#FF00FF"/>
+    <circle cx="381" cy="31" r="2" fill="#ffffff"/>
+    <circle cx="389" cy="31" r="2" fill="#ffffff"/>
+    <rect x="382" y="36" width="6" height="2" fill="#ffffff"/>
+  </g>
+    </g>
+    <!-- Explosión sincronizada -->
+    
+    <circle cx="385" cy="25" r="2.72" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;406" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;25" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.72;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="3.23" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;397.94427190999915" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;34.404564036679574" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.23;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="2.36" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;392.41640786499875" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;47.82535639108369" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.36;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="2.25" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;379.128677106876" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;43.07007380960792" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.25;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="3.26" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;363.1565411518764" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;40.87020181189678" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.26;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="2.91" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;361" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;25.000000000000004" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.91;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="3.25" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;371.24671109562587" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;15.007650711027958" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.25;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="2.53" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;379.43769410125094" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;7.880982706687238" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.53;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="2.87" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;391.1803398874989" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;5.978869674096927" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.87;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="385" cy="25" r="3.62" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="385;400.371322893124" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="25;13.832080206443006" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.62;0" dur="0.5s" begin="9s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="385" cy="25" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="9s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="9s" repeatCount="indefinite"/>
+  </circle>
+  </g><g><g filter="url(#glow-enemy)">
+    <ellipse cx="470" cy="33" rx="14" ry="10" fill="none" stroke="#FF00FF" stroke-width="1" opacity="0.5">
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="1s" repeatCount="indefinite"/>
+    </ellipse>
+    <rect x="462" y="25" width="16" height="16" rx="3" fill="#FF00FF"/>
+    <circle cx="466" cy="31" r="2" fill="#ffffff"/>
+    <circle cx="474" cy="31" r="2" fill="#ffffff"/>
+    <rect x="467" y="36" width="6" height="2" fill="#ffffff"/>
+  </g></g><g><g filter="url(#glow-enemy)">
+    <path d="M84,69 Q72,63 84,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M92,69 Q104,63 92,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M88,67 L92,75 L88,79 L84,75 Z" fill="#00FF88"/>
+    <circle cx="88" cy="71" r="2.5" fill="#ffffff"/>
+  </g></g><g><g filter="url(#glow-enemy)">
+    <path d="M169,69 Q157,63 169,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M177,69 Q189,63 177,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M173,67 L177,75 L173,79 L169,75 Z" fill="#00FF88"/>
+    <circle cx="173" cy="71" r="2.5" fill="#ffffff"/>
+  </g></g>
+  <g>
+    <!-- El enemigo parpadea y desaparece al ser "impactado" -->
+    <g>
+      <animate attributeName="opacity" 
+        values="1;1;0.2;0;1;1" 
+        keyTimes="0;0.150;0.158;0.190;0.225;1" 
+        dur="20s" 
+        repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M254,69 Q242,63 254,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M262,69 Q274,63 262,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M258,67 L262,75 L258,79 L254,75 Z" fill="#00FF88"/>
+    <circle cx="258" cy="71" r="2.5" fill="#ffffff"/>
+  </g>
+    </g>
+    <!-- Explosión sincronizada -->
+    
+    <circle cx="258" cy="63" r="3.12" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;283" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;63" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.12;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="2.72" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;279.8434588481236" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;78.87020181189678" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.72;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="3.01" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;266.9614928368735" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;90.58063897255946" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.01;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="2.67" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;249.03850716312652" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;90.58063897255946" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.67;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="3.95" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;237.77457514062633" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;77.69463130731182" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.95;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="3.00" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;230" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;63" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.00;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="2.84" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;245.86474508437578" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;54.1832212156129" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.84;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="2.04" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;249.03850716312652" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;35.419361027440544" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.04;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="2.56" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;263.25328890437413" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;46.83203922298239" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.56;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="258" cy="63" r="3.08" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="258;281.46149283687345" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;45.95422768351827" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.08;0" dur="0.5s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="258" cy="63" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="3s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="3s" repeatCount="indefinite"/>
+  </circle>
+  </g><g><g filter="url(#glow-enemy)">
+    <path d="M339,69 Q327,63 339,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M347,69 Q359,63 347,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M343,67 L347,75 L343,79 L339,75 Z" fill="#00FF88"/>
+    <circle cx="343" cy="71" r="2.5" fill="#ffffff"/>
+  </g></g>
+  <g>
+    <!-- El enemigo parpadea y desaparece al ser "impactado" -->
+    <g>
+      <animate attributeName="opacity" 
+        values="1;1;0.2;0;1;1" 
+        keyTimes="0;0.375;0.383;0.415;0.450;1" 
+        dur="20s" 
+        repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M424,69 Q412,63 424,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M432,69 Q444,63 432,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M428,67 L432,75 L428,79 L424,75 Z" fill="#00FF88"/>
+    <circle cx="428" cy="71" r="2.5" fill="#ffffff"/>
+  </g>
+    </g>
+    <!-- Explosión sincronizada -->
+    
+    <circle cx="428" cy="63" r="3.85" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;449" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;63" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.85;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="3.64" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;446.6073908706238" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;76.51906080272688" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.64;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="3.53" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;434.79837387624883" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;83.92324335849338" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.53;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="2.71" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;418.72949016875157" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;91.53169548885461" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.71;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="3.17" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;406.1565411518764" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;78.87020181189678" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.17;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="3.22" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;402" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;63" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.22;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="2.96" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;406.1565411518764" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;47.12979818810323" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.96;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="2.64" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;422.74671109562587" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;46.83203922298239" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.64;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="2.55" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;432.94427190999915" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;47.78309573927754" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.55;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="428" cy="63" r="2.54" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="428;450.6524758424985" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="63;46.542012935810746" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.54;0" dur="0.5s" begin="7.5s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="428" cy="63" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="7.5s" repeatCount="indefinite"/>
+  </circle>
+  </g><g><g filter="url(#glow-enemy)">
+    <path d="M509,69 Q497,63 509,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M517,69 Q529,63 517,77 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M513,67 L517,75 L513,79 L509,75 Z" fill="#00FF88"/>
+    <circle cx="513" cy="71" r="2.5" fill="#ffffff"/>
+  </g></g>
+  <g>
+    <!-- El enemigo parpadea y desaparece al ser "impactado" -->
+    <g>
+      <animate attributeName="opacity" 
+        values="1;1;0.2;0;1;1" 
+        keyTimes="0;0.075;0.082;0.115;0.150;1" 
+        dur="20s" 
+        repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M78,109 L70,105 L78,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M98,109 L106,105 L98,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M88,101 L98,109 L88,117 L78,109 Z" fill="#FF3366"/>
+    <circle cx="88" cy="109" r="3" fill="#ffffff" opacity="0.8"/>
+  </g>
+    </g>
+    <!-- Explosión sincronizada -->
+    
+    <circle cx="88" cy="101" r="3.19" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;107" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;101" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.19;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="3.71" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;112.27050983124843" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;118.6335575687742" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.71;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="3.05" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;96.65247584249853" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;127.6295824562643" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.05;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="2.51" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;81.20162612375115" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;121.92324335849338" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.51;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="2.41" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;63.72949016875158" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;118.6335575687742" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.41;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="2.80" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;60" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;101" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.80;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="3.45" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;64.53850716312652" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;83.95422768351828" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.45;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="3.70" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;80.89260912937621" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;79.12570012521147" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.70;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="2.44" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;97.27050983124842" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;72.46830451114539" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.44;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="88" cy="101" r="3.94" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="88;104.18033988749895" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;89.24429495415053" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.94;0" dur="0.5s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="88" cy="101" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="1.5s" repeatCount="indefinite"/>
+  </circle>
+  </g><g><g filter="url(#glow-enemy)">
+    <path d="M163,109 L155,105 L163,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M183,109 L191,105 L183,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M173,101 L183,109 L173,117 L163,109 Z" fill="#FF3366"/>
+    <circle cx="173" cy="109" r="3" fill="#ffffff" opacity="0.8"/>
+  </g></g><g><g filter="url(#glow-enemy)">
+    <path d="M248,109 L240,105 L248,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M268,109 L276,105 L268,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M258,101 L268,109 L258,117 L248,109 Z" fill="#FF3366"/>
+    <circle cx="258" cy="109" r="3" fill="#ffffff" opacity="0.8"/>
+  </g></g><g><g filter="url(#glow-enemy)">
+    <path d="M333,109 L325,105 L333,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M353,109 L361,105 L353,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M343,101 L353,109 L343,117 L333,109 Z" fill="#FF3366"/>
+    <circle cx="343" cy="109" r="3" fill="#ffffff" opacity="0.8"/>
+  </g></g><g><g filter="url(#glow-enemy)">
+    <path d="M418,109 L410,105 L418,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M438,109 L446,105 L438,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M428,101 L438,109 L428,117 L418,109 Z" fill="#FF3366"/>
+    <circle cx="428" cy="109" r="3" fill="#ffffff" opacity="0.8"/>
+  </g></g>
+  <g>
+    <!-- El enemigo parpadea y desaparece al ser "impactado" -->
+    <g>
+      <animate attributeName="opacity" 
+        values="1;1;0.2;0;1;1" 
+        keyTimes="0;0.550;0.557;0.590;0.625;1" 
+        dur="20s" 
+        repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M503,109 L495,105 L503,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M523,109 L531,105 L523,113 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M513,101 L523,109 L513,117 L503,109 Z" fill="#FF3366"/>
+    <circle cx="513" cy="109" r="3" fill="#ffffff" opacity="0.8"/>
+  </g>
+    </g>
+    <!-- Explosión sincronizada -->
+    
+    <circle cx="513" cy="101" r="2.26" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;528" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;101" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.26;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="3.25" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;527.5623058987491" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;111.58013454126451" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.25;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="2.34" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;521.3434588481235" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;126.67852593996915" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.34;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="4.00" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;503.72949016875157" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;129.5316954888546" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="4.00;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="2.66" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;491.1565411518764" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;116.87020181189678" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.66;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="3.08" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;487" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;101" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.08;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="3.33" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;498.43769410125094" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;90.41986545873549" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.33;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="3.17" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;505.58359213500125" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;78.17464360891631" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.17;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="3.30" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;520.1073908706238" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;79.12570012521147" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.30;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="513" cy="101" r="3.46" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="513;531.6073908706238" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="101;87.48093919727312" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.46;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="513" cy="101" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="11s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="11s" repeatCount="indefinite"/>
+  </circle>
+  </g>
+    <animateTransform attributeName="transform" type="translate" 
+      values="0,0; 35,0; 0,0; -35,0; 0,0" 
+      dur="7s" repeatCount="indefinite"/>
+  </g>
+  <g>
+      <animateTransform attributeName="transform" type="translate" 
+        values="220,0;270,50;290,100;270,160;220,230;170,160;150,100;170,50;220,0" 
+        dur="4s" begin="1s" repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M-10,8 L-18,4 L-10,12 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M10,8 L18,4 L10,12 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M0,0 L10,8 L0,16 L-10,8 Z" fill="#FF3366"/>
+    <circle cx="0" cy="8" r="3" fill="#ffffff" opacity="0.8"/>
+  </g>
+      <!-- Explosión cuando el atacante "es destruido" al volver arriba -->
+      
+    <circle cx="0" cy="0" r="3.52" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;29" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.52;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.68" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;23.461492836873475" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;17.04577231648172" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.68;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.42" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;8.034441853748634" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;24.72746942367399" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.42;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.79" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-6.798373876248841" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;20.92324335849338" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.79;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.13" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-24.27050983124842" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;17.633557568774197" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.13;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.34" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-24" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;2.9391523179536475e-15" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.34;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.12" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-14.562305898749054" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-10.580134541264515" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.12;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.89" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-4.944271909999161" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-15.216904260722456" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.89;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.91" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;8.343458848123575" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-25.67852593996915" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.91;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.91" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;12.13525491562421" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-8.8167787843871" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.91;0" dur="0.5s" begin="4.5s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="0" cy="0" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="4.5s" repeatCount="indefinite"/>
+  </circle>
+    </g><g>
+      <animateTransform attributeName="transform" type="translate" 
+        values="480,0;530,50;550,100;530,160;480,230;430,160;410,100;430,50;480,0" 
+        dur="5s" begin="4s" repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M-4,6 Q-16,0 -4,14 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M4,6 Q16,0 4,14 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M0,4 L4,12 L0,16 L-4,12 Z" fill="#00FF88"/>
+    <circle cx="0" cy="8" r="2.5" fill="#ffffff"/>
+  </g>
+      <!-- Explosión cuando el atacante "es destruido" al volver arriba -->
+      
+    <circle cx="0" cy="0" r="2.54" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;26" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.54;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.30" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;20.225424859373685" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;14.694631307311829" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.30;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.30" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;7.725424859373686" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;23.776412907378838" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.30;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.04" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-5.253288904374105" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;16.167960777017612" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.04;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.89" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-21.84345884812358" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;15.870201811896777" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.89;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.02" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-21" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;2.5717582782094417e-15" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.02;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.71" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-12.135254915624213" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-8.816778784387095" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.71;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="4.00" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-4.944271909999161" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-15.216904260722456" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="4.00;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.83" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;6.798373876248839" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-20.92324335849338" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.83;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.29" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;18.60739087062379" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-13.519060802726887" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.29;0" dur="0.5s" begin="8.5s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="0" cy="0" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="8.5s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="8.5s" repeatCount="indefinite"/>
+  </circle>
+    </g><g>
+      <animateTransform attributeName="transform" type="translate" 
+        values="680,0;730,50;750,100;730,160;680,230;630,160;610,100;630,50;680,0" 
+        dur="4.5s" begin="7s" repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M-10,8 L-18,4 L-10,12 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M10,8 L18,4 L10,12 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M0,0 L10,8 L0,16 L-10,8 Z" fill="#FF3366"/>
+    <circle cx="0" cy="8" r="3" fill="#ffffff" opacity="0.8"/>
+  </g>
+      <!-- Explosión cuando el atacante "es destruido" al volver arriba -->
+      
+    <circle cx="0" cy="0" r="2.57" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;23" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.57;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.87" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;13.753288904374106" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;9.992349288972044" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.87;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.92" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;5.253288904374107" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;16.16796077701761" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.92;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.74" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-5.871322893124" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;18.07007380960792" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.74;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.63" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-19.416407864998735" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;14.106846055019357" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.63;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.64" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-23" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;2.8166876380389124e-15" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.64;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.60" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-12.135254915624213" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-8.816778784387095" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.60;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.02" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-8.034441853748637" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-24.72746942367399" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.02;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.85" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;4.635254915624208" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-14.265847744427305" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.85;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.56" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;17.798373876248842" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-12.931275550434414" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.56;0" dur="0.5s" begin="11s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="0" cy="0" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="11s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="11s" repeatCount="indefinite"/>
+  </circle>
+    </g><g>
+      <animateTransform attributeName="transform" type="translate" 
+        values="380,0;430,50;450,100;430,160;380,230;330,160;310,100;330,50;380,0" 
+        dur="5.5s" begin="10s" repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M-4,6 Q-16,0 -4,14 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M4,6 Q16,0 4,14 Z" fill="#00FF88" opacity="0.8"/>
+    <path d="M0,4 L4,12 L0,16 L-4,12 Z" fill="#00FF88"/>
+    <circle cx="0" cy="8" r="2.5" fill="#ffffff"/>
+  </g>
+      <!-- Explosión cuando el atacante "es destruido" al volver arriba -->
+      
+    <circle cx="0" cy="0" r="2.38" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;24" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.38;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.93" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;22.65247584249853" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;16.457987064189247" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.93;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.76" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;4.944271909999159" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;15.216904260722456" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.76;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.47" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-7.725424859373684" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;23.77641290737884" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.47;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.25" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-17.798373876248842" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;12.931275550434412" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.25;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.69" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-26" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;3.184081677783118e-15" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.69;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.13" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-16.18033988749895" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-11.75570504584946" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.13;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.00" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-6.798373876248847" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-20.923243358493377" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.00;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.62" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;6.489356881873892" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-19.972186842198226" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.62;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.89" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;23.46149283687347" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-17.045772316481727" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.89;0" dur="0.5s" begin="15s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="0" cy="0" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="15s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="15s" repeatCount="indefinite"/>
+  </circle>
+    </g><g>
+      <animateTransform attributeName="transform" type="translate" 
+        values="580,0;630,50;650,100;630,160;580,230;530,160;510,100;530,50;580,0" 
+        dur="4s" begin="13s" repeatCount="indefinite"/>
+      <g filter="url(#glow-enemy)">
+    <path d="M-10,8 L-18,4 L-10,12 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M10,8 L18,4 L10,12 Z" fill="#FF3366" opacity="0.7"/>
+    <path d="M0,0 L10,8 L0,16 L-10,8 Z" fill="#FF3366"/>
+    <circle cx="0" cy="8" r="3" fill="#ffffff" opacity="0.8"/>
+  </g>
+      <!-- Explosión cuando el atacante "es destruido" al volver arriba -->
+      
+    <circle cx="0" cy="0" r="3.28" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;15" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.28;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.00" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;15.371322893124002" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;11.16791979355699" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.00;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.78" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;5.871322893124002" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;18.070073809607916" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.78;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.08" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-4.63525491562421" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;14.265847744427305" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.08;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.93" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-16.180339887498945" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;11.755705045849465" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.93;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.63" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-22" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;2.6942229581241772e-15" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.63;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.60" fill="#FFCC00" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-20.225424859373685" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-14.694631307311825" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.60;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3.97" fill="#FF3366" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;-8.034441853748637" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-24.72746942367399" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3.97;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.69" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;8.652475842498522" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-26.629582456264302" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.69;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="2.05" fill="#FF6600" opacity="0">
+      <animate attributeName="opacity" values="0;1;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="0;22.652475842498525" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="0;-16.457987064189254" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2.05;0" dur="0.5s" begin="16.5s" repeatCount="indefinite"/>
+    </circle>
+  <circle cx="0" cy="0" r="8" fill="#ffffff" opacity="0">
+    <animate attributeName="opacity" values="0;0.9;0" dur="0.3s" begin="16.5s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4;20;4" dur="0.3s" begin="16.5s" repeatCount="indefinite"/>
+  </circle>
+    </g>
+  
+  <!-- Nave + láseres (van encima de enemigos para que se vean) -->
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" 
+      values="100,230;220,210;340,245;460,205;580,235;700,215;820,230;700,215;580,235;460,205;340,245;220,210;100,230" 
+      dur="14s" 
+      repeatCount="indefinite" 
+      calcMode="spline" 
+      keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
+    
+    <!-- Motores -->
+    <ellipse cx="-12" cy="5" rx="3" ry="6" fill="#FF6600" opacity="0.8">
+      <animate attributeName="ry" values="6;10;6" dur="0.15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="0.15s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="12" cy="5" rx="3" ry="6" fill="#FF6600" opacity="0.8">
+      <animate attributeName="ry" values="6;10;6" dur="0.15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="0.15s" repeatCount="indefinite"/>
+    </ellipse>
+    
+    <!-- Sombra -->
+    <ellipse cx="0" cy="12" rx="15" ry="4" fill="#00F5FF" opacity="0.15">
+      <animate attributeName="rx" values="15;20;15" dur="2s" repeatCount="indefinite"/>
+    </ellipse>
+    
+    <!-- Nave -->
+    <g filter="url(#glow-player)">
+      <polygon points="-8,-5 -20,10 -8,5" fill="#00F5FF" opacity="0.9"/>
+      <polygon points="8,-5 20,10 8,5" fill="#00F5FF" opacity="0.9"/>
+      <polygon points="-8,8 8,8 0,-18" fill="#00F5FF"/>
+      <polygon points="-3,-2 3,-2 0,-10" fill="#ffffff" opacity="0.9"/>
+    </g>
+    
+    <!-- Glow aura -->
+    <circle cx="0" cy="0" r="25" fill="#00F5FF" opacity="0.08">
+      <animate attributeName="r" values="25;30;25" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- LÁSERES: disparan desde la nave y suben -->
+    
+  <g filter="url(#glow-laser)">
+    <rect x="-10" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1.2s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1.2s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-9" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1.2s" begin="0.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1.2s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="6" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1.2s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1.2s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="7" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1.2s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1.2s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="-10" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-9" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1s" begin="3s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="6" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1s" begin="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1s" begin="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="7" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1s" begin="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1s" begin="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="-2" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="0.9s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="0.9s" begin="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-1" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="0.9s" begin="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="0.9s" begin="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="-10" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1.1s" begin="7s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1.1s" begin="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-9" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1.1s" begin="7s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1.1s" begin="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="6" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1.1s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1.1s" begin="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="7" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1.1s" begin="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1.1s" begin="8.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="-2" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="0.8s" begin="10s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="0.8s" begin="10s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-1" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="0.8s" begin="10s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="0.8s" begin="10s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="-10" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1s" begin="11.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1s" begin="11.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="-9" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1s" begin="11.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1s" begin="11.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+    
+  <g filter="url(#glow-laser)">
+    <rect x="6" y="-28" width="4" height="16" rx="2" fill="#FFE600" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1s" begin="13s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1s" begin="13s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="7" y="-28" width="2" height="16" rx="1" fill="#ffffff" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.8;1" dur="1s" begin="13s" repeatCount="indefinite"/>
+      <animate attributeName="y" from="-28" to="-320" dur="1s" begin="13s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  </g>
+  
+  
+  <rect x="10" y="8" width="200" height="75" rx="8" fill="url(#hudGrad)" stroke="#005f5f" stroke-width="1" opacity="0.8"/>
+  <line x1="20" y1="20" x2="100" y2="20" stroke="#00F5FF" stroke-width="1" opacity="0.5"/>
+  <text x="20" y="35" fill="#00F5FF" font-size="14" font-family="monospace" font-weight="bold">
+    SCORE: <tspan fill="#FFE600">004250</tspan>
+  </text>
+  <text x="20" y="52" fill="#00F5FF" font-size="12" font-family="monospace">
+    LEVEL: <tspan fill="#00FF88">03</tspan>
+  </text>
+  <text x="20" y="68" fill="#00F5FF" font-size="10" font-family="monospace" opacity="0.6">
+    HI-SCORE: 009800
+  </text>
+  <g transform="translate(20, 78)">
+    <text x="0" y="10" fill="#00F5FF" font-size="10" font-family="monospace">LIVES:</text>
+    
+    <g transform="translate(55, 2) scale(0.5)">
+      <polygon points="0,0 6,10 0,8 -6,10" fill="#00F5FF"/>
+    </g>
+    <g transform="translate(73, 2) scale(0.5)">
+      <polygon points="0,0 6,10 0,8 -6,10" fill="#00F5FF"/>
+    </g>
+    <g transform="translate(91, 2) scale(0.5)">
+      <polygon points="0,0 6,10 0,8 -6,10" fill="#00F5FF"/>
+    </g>
+  </g>
+  <rect x="740" y="15" width="140" height="6" rx="3" fill="none" stroke="#005f5f" stroke-width="1"/>
+  <rect x="740" y="15" width="100" height="6" rx="3" fill="#00F5FF" opacity="0.8">
+    <animate attributeName="width" values="100;70;100" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="740" y="32" fill="#00F5FF" font-size="9" font-family="monospace" opacity="0.7">SHIELD ENERGY</text>
+  
+  
+  <text x="880" y="35" fill="#00F5FF" font-size="20" font-family="monospace" font-weight="bold" text-anchor="end" opacity="0.9">
+    GALAGA
+    <animate attributeName="opacity" values="0.9;0.3;0.9" dur="2s" repeatCount="indefinite"/>
+  </text>
+  <text x="880" y="52" fill="#005f5f" font-size="9" font-family="monospace" text-anchor="end">
+    ARCADE EDITION
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+  </text>
+  
+  
+  <defs>
+    <pattern id="scanlines" x="0" y="0" width="1" height="4" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="1" height="2" fill="#000000" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="900" height="280" fill="url(#scanlines)" pointer-events="none"/>
+  <rect x="0" y="0" width="900" height="280" fill="none" stroke="#000000" stroke-width="20" opacity="0.3" rx="10"/>
+</svg>
